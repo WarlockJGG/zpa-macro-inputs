@@ -1,16 +1,16 @@
 # ZPA Macro Bias weekly inputs. Lines starting with # are ignored.
-# Week of Monday 2026-12-21. Filled 2026-12-19 from: central-bank statements, rateprobability.com (OIS pricing to mid-March 2027),
+# Week of Monday 2026-12-28. Filled 2026-12-26 from: central-bank statements, rateprobability.com (OIS pricing to mid-March 2027),
 # rbaratewatch.com (ASX), FRED DGS2 (US 2y) and tradingeconomics.com (other 2y yields). NZD and CAD expected change are estimates from news reports.
 # expected_change_bp_3m: market-priced change in the policy rate over the next ~3 months, in basis points (cut = negative)
 # stance: 1 hawkish, 0 neutral, -1 dovish (from the last central-bank statement)
 # yield_2y_4w_ago: the 2-year yield four weeks earlier
 # cot_net_pctile: leveraged-funds net position as a 0-100 percentile of the last 3 years (leave 50 if unknown)
 date,currency,policy_rate,expected_change_bp_3m,stance,yield_2y,yield_2y_4w_ago,cot_net_pctile
-2026-12-21,USD,4.25,38,1,4.71,4.80,50
-2026-12-21,EUR,2.75,16,1,3.09,3.12,50
-2026-12-21,GBP,4.00,29,1,4.72,4.92,50
-2026-12-21,JPY,1.50,15,1,1.87,1.85,50
-2026-12-21,AUD,4.85,-2,0,4.55,4.73,50
-2026-12-21,NZD,3.00,15,1,3.91,3.92,50
-2026-12-21,CAD,2.75,5,0,3.22,3.30,50
-2026-12-21,CHF,0.00,0,0,0.23,0.31,50
+2026-12-28,USD,4.25,38,1,4.85,4.63,50
+2026-12-28,EUR,2.75,16,1,3.10,3.02,50
+2026-12-28,GBP,4.00,29,1,4.66,4.79,50
+2026-12-28,JPY,1.50,18,1,1.92,1.74,50
+2026-12-28,AUD,4.85,-2,0,4.59,4.69,50
+2026-12-28,NZD,3.00,15,1,3.93,3.83,50
+2026-12-28,CAD,2.75,5,0,3.24,3.27,50
+2026-12-28,CHF,0.00,0,0,0.27,0.31,50
